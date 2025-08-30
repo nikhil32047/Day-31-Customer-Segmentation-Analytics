@@ -1,0 +1,42 @@
+Topics & Explanations
+
+1. SQL Window Functions (ROW_NUMBER, RANK, DENSE_RANK)
+
+Window functions allow advanced analytics over partitions of data.
+
+ROW_NUMBER(): Assigns a unique sequential number to each row.
+
+RANK(): Gives rank with gaps for ties.
+
+DENSE_RANK(): Similar to RANK but without gaps.
+💡 Example: Ranking customers by purchase amount to identify top buyers.
+
+2. Data Normalization Techniques
+
+Normalization scales numerical values into a common range.
+
+Min-Max Scaling: Transforms values into 0–1 range.
+
+Z-Score Normalization: Standardizes values based on mean & standard deviation.
+💡 Example: Preparing customer income data for machine learning models.
+
+3. Matplotlib Advanced Visualization
+
+Customizing legends, annotations, and styles.
+
+Using subplots to compare multiple charts.
+💡 Example: Creating a multi-panel chart comparing sales vs. profit across regions.
+
+4. Power BI Relationships & Data Model
+
+Managing relationships between tables (one-to-many, many-to-many).
+
+Building a star schema in Power BI.
+💡 Example: Linking Orders, Customers, and Products tables to analyze KPIs in one dashboard.
+
+5. Case Study: Customer Segmentation Dashboard
+
+Data Prep: Normalize features like Age, Income, Spending Score.
+
+Visualization: SQL for ranking, Python for clustering, Power BI for dashboards.
+💡 Outcome: A visual dashboard showing customer groups (high spenders, budget buyers, loyal customers).
